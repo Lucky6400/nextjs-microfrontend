@@ -1,0 +1,15 @@
+{
+  "name": "@repo/design-tokens",
+  "version": "0.1.0",
+  "private": true,
+  "main": "./tailwind.preset.ts",
+  "exports": {
+    ".": "./tailwind.preset.ts",
+    "./globals.css": "./globals.css",
+    "./theme.css": "./theme.css"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.8.3"
+  }
+}

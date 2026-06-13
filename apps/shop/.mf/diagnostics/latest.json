@@ -1,0 +1,35 @@
+{
+  "bundler": {
+    "name": "webpack"
+  },
+  "mfConfig": {
+    "name": "shop",
+    "exposes": {
+      "./HomePage": "./components/pages/HomePage",
+      "./ProductsPage": "./components/pages/ProductsPage",
+      "./ProductDetailPage": "./components/pages/ProductDetailPage",
+      "./CategoriesPage": "./components/pages/CategoriesPage",
+      "./CategoryProductsPage": "./components/pages/CategoryProductsPage",
+      "./SearchPage": "./components/pages/SearchPage",
+      "./DealsPage": "./components/pages/DealsPage",
+      "./ComparePage": "./components/pages/ComparePage",
+      "./ProductCard": "./components/ProductCard",
+      "./SearchAutocomplete": "./components/SearchAutocomplete"
+    }
+  },
+  "latestErrorEvent": {
+    "code": "BUILD-001",
+    "message": "Failed to find expose module. #BUILD-001\nargs: {\"exposeModules\":[{\"name\":\"./HomePage\",\"module\":null,\"request\":\"./components/pages/HomePage\"}],\"FEDERATION_WEBPACK_PATH\":\"C:\\\\Code\\\\nextjs-microfrontend\\\\node_modules\\\\.pnpm\\\\webpack@5.105.3_postcss@8.5.15\\\\node_modules\\\\webpack\\\\lib\\\\index.js\"}\nView the docs to see how to solve: https://module-federation.io/guide/troubleshooting/build#build-001",
+    "args": {
+      "exposeModules": [
+        {
+          "name": "./HomePage",
+          "module": null,
+          "request": "./components/pages/HomePage"
+        }
+      ],
+      "FEDERATION_WEBPACK_PATH": "C:\\Code\\nextjs-microfrontend\\node_modules\\.pnpm\\webpack@5.105.3_postcss@8.5.15\\node_modules\\webpack\\lib\\index.js"
+    },
+    "timestamp": 1781354690654
+  }
+}

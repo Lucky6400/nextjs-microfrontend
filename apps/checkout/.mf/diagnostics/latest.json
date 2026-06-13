@@ -1,0 +1,31 @@
+{
+  "bundler": {
+    "name": "webpack"
+  },
+  "mfConfig": {
+    "name": "checkout",
+    "exposes": {
+      "./GuestCheckoutGate": "./components/GuestCheckoutGate",
+      "./ShippingPage": "./components/ShippingPage",
+      "./ReviewPage": "./components/ReviewPage",
+      "./PaymentPage": "./components/PaymentPage",
+      "./PaymentSuccessPage": "./components/PaymentSuccessPage",
+      "./OrderReceiptPage": "./components/OrderReceiptPage"
+    }
+  },
+  "latestErrorEvent": {
+    "code": "BUILD-001",
+    "message": "Failed to find expose module. #BUILD-001\nargs: {\"exposeModules\":[{\"name\":\"./GuestCheckoutGate\",\"module\":null,\"request\":\"./components/GuestCheckoutGate\"}],\"FEDERATION_WEBPACK_PATH\":\"C:\\\\Code\\\\nextjs-microfrontend\\\\node_modules\\\\.pnpm\\\\webpack@5.105.3_postcss@8.5.15\\\\node_modules\\\\webpack\\\\lib\\\\index.js\"}\nView the docs to see how to solve: https://module-federation.io/guide/troubleshooting/build#build-001",
+    "args": {
+      "exposeModules": [
+        {
+          "name": "./GuestCheckoutGate",
+          "module": null,
+          "request": "./components/GuestCheckoutGate"
+        }
+      ],
+      "FEDERATION_WEBPACK_PATH": "C:\\Code\\nextjs-microfrontend\\node_modules\\.pnpm\\webpack@5.105.3_postcss@8.5.15\\node_modules\\webpack\\lib\\index.js"
+    },
+    "timestamp": 1781354720608
+  }
+}

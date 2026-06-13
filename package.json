@@ -1,0 +1,29 @@
+{
+  "name": "nextjs-microfrontend",
+  "private": true,
+  "packageManager": "pnpm@9.15.4",
+  "pnpm": {
+    "overrides": {
+      "webpack": "5.105.3",
+      "@module-federation/nextjs-mf": "8.8.66",
+      "enhanced-resolve": "5.18.1"
+    }
+  },
+  "scripts": {
+    "dev": "concurrently -n host,shop,cart,checkout,reviews,account,orders,content -c blue,green,cyan,yellow,magenta,red,white,gray \"pnpm --filter host dev\" \"pnpm --filter shop dev\" \"pnpm --filter cart dev\" \"pnpm --filter checkout dev\" \"pnpm --filter reviews dev\" \"pnpm --filter account dev\" \"pnpm --filter orders dev\" \"pnpm --filter content dev\"",
+    "build": "pnpm --filter shop build && pnpm --filter cart build && pnpm --filter checkout build && pnpm --filter reviews build && pnpm --filter account build && pnpm --filter orders build && pnpm --filter content build && pnpm --filter host build",
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck",
+    "dev:host": "pnpm --filter host dev",
+    "dev:shop": "pnpm --filter shop dev",
+    "dev:cart": "pnpm --filter cart dev",
+    "dev:checkout": "pnpm --filter checkout dev",
+    "dev:reviews": "pnpm --filter reviews dev",
+    "dev:account": "pnpm --filter account dev",
+    "dev:orders": "pnpm --filter orders dev",
+    "dev:content": "pnpm --filter content dev"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
